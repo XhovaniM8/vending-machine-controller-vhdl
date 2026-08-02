@@ -1,0 +1,15 @@
+# Nexys 3 (Xilinx Spartan-6) constraints for vm_fsm
+# Inputs
+
+NET "clk"        LOC = "V10"; # Input to 100MHz Clock
+NET "reset"      LOC = "T10"; # Asynchronous Reset on Switch 0
+NET "nickel_in"  LOC = "T9";  # Nickel_in to Switch
+NET "dime_in"    LOC = "V9";  # Dime_in to Switch
+NET "quarter_in" LOC = "M8";  # Quarter_in to Switch
+
+# Outputs
+
+NET "cout"        LOC = "U16"; # 1-2 Hz Clock to LD0
+NET "nickel_out"  LOC = "V16"; # Nickel_Out to LD1
+NET "dime_out"    LOC = "U15"; # Dime_Out to LD2
+NET "candy_out"   LOC = "H11"; # Candy_Out to LD5
